@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details — Mezo Store</title>
+    <meta name="description" content="View product details, features, and purchase options on Mezo Store digital marketplace.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="has-watermark">
+    <!-- Background Watermark -->
+    <div class="bg-watermark">Moaz elsayed</div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="brand-icon">⬡</span>
+            <span class="brand-text">Mezo<span class="brand-accent"> Store</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link" id="nav-market">Market</a>
+            <a href="#" class="nav-link" id="nav-exchange">Exchange</a>
+            <a href="dashboard.html" class="nav-link" id="nav-vault">Vault</a>
+        </div>
+        <div class="nav-actions">
+            <button class="nav-icon-btn" id="search-toggle">
+                <span class="material-icons-outlined">search</span>
+            </button>
+            <button class="nav-icon-btn cart-btn" id="cart-toggle">
+                <span class="material-icons-outlined">shopping_bag</span>
+                <span class="cart-badge" id="cart-badge">0</span>
+            </button>
+            <button class="nav-icon-btn" id="nav-profile-btn">
+                <span class="material-icons-outlined">person</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-container">
+            <span class="material-icons-outlined search-icon">search</span>
+            <input type="text" class="search-input" placeholder="Search the digital vault..." id="search-input">
+            <button class="search-close" id="search-close">
+                <span class="material-icons-outlined">close</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Product Detail Page -->
+    <main class="product-detail-page" id="product-detail-page">
+        <div class="product-breadcrumb">
+            <a href="index.html">Market</a>
+            <span class="material-icons-outlined">chevron_right</span>
+            <span id="breadcrumb-category">Product</span>
+            <span class="material-icons-outlined">chevron_right</span>
+            <span id="breadcrumb-name">Loading...</span>
+        </div>
+
+        <div class="product-detail-grid">
+            <div class="product-visual">
+                <div class="product-image-box" id="product-image-box">
+                    <div class="product-badge" id="product-badge">NEW</div>
+                    <div class="product-icon-large" id="product-icon-large">🎮</div>
+                </div>
+                <div class="product-gallery">
+                    <div class="gallery-dot active"></div>
+                    <div class="gallery-dot"></div>
+                    <div class="gallery-dot"></div>
+                </div>
+            </div>
+
+            <div class="product-info">
+                <div class="product-meta-tags">
+                    <span class="meta-chip" id="product-type-chip">Digital License</span>
+                    <span class="meta-chip accent" id="product-access-chip">Instant Unlock</span>
+                </div>
+                <h1 class="product-detail-title" id="product-detail-title">Discord Nitro</h1>
+                <p class="product-detail-desc" id="product-detail-desc">
+                    Unleash the ultimate digital communication experience with enhanced features and premium customization.
+                </p>
+
+                <div class="product-price-block">
+                    <span class="price-current" id="price-current">$9.99</span>
+                    <span class="price-original" id="price-original">$12.99</span>
+                    <span class="price-save" id="price-save">SAVE 23%</span>
+                </div>
+
+                <div class="product-features" id="product-features">
+                    <div class="feature-item">
+                        <span class="material-icons-outlined">bolt</span>
+                        <div>
+                            <strong>Server Boosts</strong>
+                            <p>2 Server Boosts + 30% off extra Boosts to power your community.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="material-icons-outlined">hd</span>
+                        <div>
+                            <strong>HD Streaming</strong>
+                            <p>Stream in 4K and 60fps for a crystal-clear gaming broadcast.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="material-icons-outlined">emoji_emotions</span>
+                        <div>
+                            <strong>Global Emojis</strong>
+                            <p>Use any emoji from any server anywhere, including animated ones.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-actions">
+                    <button class="btn btn-purchase" id="add-to-cart-btn">
+                        <span class="material-icons-outlined">flash_on</span>
+                        Add to Cart
+                    </button>
+                    <button class="btn btn-secondary" id="buy-now-btn">
+                        Buy Now
+                    </button>
+                </div>
+
+                <div class="product-trust">
+                    <div class="trust-item">
+                        <span class="material-icons-outlined">verified</span>
+                        <span>Verified Seller</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="material-icons-outlined">lock</span>
+                        <span>Encrypted Delivery</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="material-icons-outlined">refresh</span>
+                        <span>Instant Refund</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <div class="related-section">
+            <h2 class="section-title">You Might Also Like</h2>
+            <div class="products-grid" id="related-products-grid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer-product">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="brand-icon">⬡</span>
+                <span class="brand-text">Mezo<span class="brand-accent"> Store</span></span>
+                <p class="footer-tagline">The future is not delivered by mail; it is downloaded via the grid.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Market</h4>
+                <a href="#">Gaming</a>
+                <a href="#">Software</a>
+                <a href="#">Streaming</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Contact</a>
+                <a href="#">API Docs</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Mezo Store. Copyrights by Moaz elsayed.</span>
+        </div>
+    </footer>
+
+    <!-- Bottom Nav (mobile) -->
+    <nav class="bottom-nav" id="bottom-nav">
+        <a href="index.html" class="bottom-nav-item" id="bnav-market">
+            <span class="material-icons-outlined">grid_view</span>
+            <span>Market</span>
+        </a>
+        <a href="#" class="bottom-nav-item" id="bnav-search">
+            <span class="material-icons-outlined">search</span>
+            <span>Search</span>
+        </a>
+        <a href="dashboard.html" class="bottom-nav-item" id="bnav-keys">
+            <span class="material-icons-outlined">vpn_key</span>
+            <span>Keys</span>
+        </a>
+        <a href="dashboard.html" class="bottom-nav-item" id="bnav-profile">
+            <span class="material-icons-outlined">person</span>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close-btn" id="cart-close">
+                <span class="material-icons-outlined">close</span>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="cart-empty" id="cart-empty">
+                <span class="material-icons-outlined">shopping_bag</span>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-value" id="cart-total-value">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-block" id="checkout-btn">
+                Proceed to Checkout
+                <span class="material-icons-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

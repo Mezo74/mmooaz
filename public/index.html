@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mezo Store — Digital Product Store</title>
+    <meta name="description" content="Premium digital product marketplace. Discover software licenses, game keys, streaming subscriptions, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="has-watermark">
+    <!-- Background Watermark -->
+    <div class="bg-watermark">Moaz elsayed</div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="brand-icon">⬡</span>
+            <span class="brand-text">Mezo<span class="brand-accent"> Store</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active" id="nav-market">Market</a>
+            <a href="#" class="nav-link" id="nav-exchange">Exchange</a>
+            <a href="dashboard.html" class="nav-link" id="nav-vault">Vault</a>
+        </div>
+        <div class="nav-actions">
+            <button class="nav-icon-btn" id="search-toggle">
+                <span class="material-icons-outlined">search</span>
+            </button>
+            <button class="nav-icon-btn cart-btn" id="cart-toggle">
+                <span class="material-icons-outlined">shopping_bag</span>
+                <span class="cart-badge" id="cart-badge">0</span>
+            </button>
+            <button class="nav-icon-btn" id="nav-profile-btn">
+                <span class="material-icons-outlined">person</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-container">
+            <span class="material-icons-outlined search-icon">search</span>
+            <input type="text" class="search-input" placeholder="Search the digital vault..." id="search-input">
+            <button class="search-close" id="search-close">
+                <span class="material-icons-outlined">close</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero-section">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="hero-label">
+                <span class="label-dot"></span>
+                FEATURED_DROPS
+            </div>
+            <h1 class="hero-title">
+                The Digital<br>
+                <span class="title-gradient">Luminary</span>
+            </h1>
+            <p class="hero-subtitle">Premium digital assets, software licenses, and subscriptions — delivered instantly through the grid.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" id="explore-btn">
+                    Explore Market
+                    <span class="material-icons-outlined">arrow_forward</span>
+                </button>
+                <button class="btn btn-secondary" id="learn-more-btn">Learn More</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-value">2.4K+</span>
+                    <span class="stat-label">PRODUCTS</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value">99.9%</span>
+                    <span class="stat-label">UPTIME</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value">< 2s</span>
+                    <span class="stat-label">DELIVERY</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <div class="fc-icon">🎮</div>
+                <div class="fc-name">Discord Nitro</div>
+                <div class="fc-desc">1 Month Premium Access</div>
+                <div class="fc-price">$9.99</div>
+            </div>
+            <div class="floating-card card-2">
+                <div class="fc-icon">🎵</div>
+                <div class="fc-name">Spotify Family</div>
+                <div class="fc-desc">Unlimited Ad-Free Music</div>
+                <div class="fc-price">$14.99</div>
+            </div>
+            <div class="floating-card card-3">
+                <div class="fc-icon">🎬</div>
+                <div class="fc-name">Netflix 4K</div>
+                <div class="fc-desc">UHD Streaming / 4 Screens</div>
+                <div class="fc-price">$19.99</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section" id="categories-section">
+        <div class="section-header">
+            <div class="section-label">
+                <span class="label-dot"></span>
+                NAVIGATE_VAULT
+            </div>
+            <h2 class="section-title">Browse Categories</h2>
+        </div>
+        <div class="categories-grid">
+            <div class="category-card" data-category="gaming">
+                <div class="cat-icon-wrap">
+                    <span class="material-icons-outlined">sports_esports</span>
+                </div>
+                <h3>Gaming</h3>
+                <p>Game keys & in-game items</p>
+                <span class="cat-count">340+ items</span>
+            </div>
+            <div class="category-card" data-category="software">
+                <div class="cat-icon-wrap">
+                    <span class="material-icons-outlined">code</span>
+                </div>
+                <h3>Software</h3>
+                <p>Licenses & dev tools</p>
+                <span class="cat-count">520+ items</span>
+            </div>
+            <div class="category-card" data-category="streaming">
+                <div class="cat-icon-wrap">
+                    <span class="material-icons-outlined">play_circle</span>
+                </div>
+                <h3>Streaming</h3>
+                <p>Music, video & entertainment</p>
+                <span class="cat-count">180+ items</span>
+            </div>
+            <div class="category-card" data-category="security">
+                <div class="cat-icon-wrap">
+                    <span class="material-icons-outlined">shield</span>
+                </div>
+                <h3>Security</h3>
+                <p>VPNs & antivirus protection</p>
+                <span class="cat-count">95+ items</span>
+            </div>
+            <div class="category-card" data-category="productivity">
+                <div class="cat-icon-wrap">
+                    <span class="material-icons-outlined">dashboard</span>
+                </div>
+                <h3>Productivity</h3>
+                <p>Office suites & cloud tools</p>
+                <span class="cat-count">210+ items</span>
+            </div>
+            <div class="category-card" data-category="os">
+                <div class="cat-icon-wrap">
+                    <span class="material-icons-outlined">computer</span>
+                </div>
+                <h3>OS & Systems</h3>
+                <p>Operating system licenses</p>
+                <span class="cat-count">45+ items</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Active Inventory / Products Grid -->
+    <section class="products-section" id="products-section">
+        <div class="section-header">
+            <div class="section-label">
+                <span class="label-dot"></span>
+                ACTIVE_INVENTORY
+            </div>
+            <h2 class="section-title">Trending Products</h2>
+            <div class="filter-chips">
+                <button class="chip active" data-filter="all">All</button>
+                <button class="chip" data-filter="gaming">Gaming</button>
+                <button class="chip" data-filter="software">Software</button>
+                <button class="chip" data-filter="streaming">Streaming</button>
+                <button class="chip" data-filter="security">Security</button>
+            </div>
+        </div>
+        <div class="products-grid" id="products-grid">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta-section">
+        <div class="cta-glow"></div>
+        <div class="cta-content">
+            <h2 class="cta-title">Ready to enter<br><span class="title-gradient">The Grid?</span></h2>
+            <p class="cta-desc">Join thousands of digital operatives. Instant delivery, encrypted transactions, zero friction.</p>
+            <button class="btn btn-primary btn-lg" id="cta-join-btn">
+                Get Started
+                <span class="material-icons-outlined">rocket_launch</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="brand-icon">⬡</span>
+                <span class="brand-text">Mezo<span class="brand-accent"> Store</span></span>
+                <p class="footer-tagline">The future is not delivered by mail; it is downloaded via the grid.</p>
+                <p class="footer-credit" style="margin-top: 10px; font-size: 0.8rem; color: var(--primary);">Designed by Moaz elsayed</p>
+            </div>
+            <div class="footer-links">
+                <h4>Market</h4>
+                <a href="#">Gaming</a>
+                <a href="#">Software</a>
+                <a href="#">Streaming</a>
+                <a href="#">Security</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Contact</a>
+                <a href="#">Status</a>
+                <a href="#">API Docs</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Mezo Store. Copyrights by Moaz elsayed.</span>
+            <div class="footer-legal">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Navigation (mobile) -->
+    <nav class="bottom-nav" id="bottom-nav">
+        <a href="index.html" class="bottom-nav-item active" id="bnav-market">
+            <span class="material-icons-outlined">grid_view</span>
+            <span>Market</span>
+        </a>
+        <a href="#" class="bottom-nav-item" id="bnav-search">
+            <span class="material-icons-outlined">search</span>
+            <span>Search</span>
+        </a>
+        <a href="dashboard.html" class="bottom-nav-item" id="bnav-keys">
+            <span class="material-icons-outlined">vpn_key</span>
+            <span>Keys</span>
+        </a>
+        <a href="dashboard.html" class="bottom-nav-item" id="bnav-profile">
+            <span class="material-icons-outlined">person</span>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close-btn" id="cart-close">
+                <span class="material-icons-outlined">close</span>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="cart-empty" id="cart-empty">
+                <span class="material-icons-outlined">shopping_bag</span>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-value" id="cart-total-value">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-block" id="checkout-btn">
+                Proceed to Checkout
+                <span class="material-icons-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

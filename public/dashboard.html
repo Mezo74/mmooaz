@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Mezo Store</title>
+    <meta name="description" content="Manage your digital assets, licenses, and account settings on Mezo Store.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="has-watermark">
+    <!-- Background Watermark -->
+    <div class="bg-watermark">Moaz elsayed</div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="brand-icon">⬡</span>
+            <span class="brand-text">Mezo<span class="brand-accent"> Store</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link" id="nav-market">Market</a>
+            <a href="#" class="nav-link" id="nav-exchange">Exchange</a>
+            <a href="dashboard.html" class="nav-link active" id="nav-vault">Vault</a>
+        </div>
+        <div class="nav-actions">
+            <button class="nav-icon-btn cart-btn" id="cart-toggle">
+                <span class="material-icons-outlined">shopping_bag</span>
+                <span class="cart-badge" id="cart-badge">0</span>
+            </button>
+            <button class="nav-icon-btn" id="nav-profile-btn">
+                <span class="material-icons-outlined">person</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Dashboard Page -->
+    <main class="dashboard-page" id="dashboard-page">
+        <!-- User Profile Header -->
+        <div class="dash-profile-header">
+            <div class="dash-profile-glow"></div>
+            <div class="dash-avatar">
+                <span class="avatar-letter">C</span>
+                <span class="avatar-status"></span>
+            </div>
+            <div class="dash-profile-info">
+                <h1 class="dash-username">CYBER_PUNK_88</h1>
+                <span class="dash-tier">
+                    <span class="material-icons-outlined">military_tech</span>
+                    Tier 3 Operative
+                </span>
+            </div>
+            <div class="dash-profile-stats">
+                <div class="dash-stat">
+                    <span class="dash-stat-value">99.9%</span>
+                    <span class="dash-stat-label">TRUST SCORE</span>
+                </div>
+                <div class="dash-stat">
+                    <span class="dash-stat-value">MAX</span>
+                    <span class="dash-stat-label">CLEARANCE</span>
+                </div>
+                <div class="dash-stat">
+                    <span class="dash-stat-value">47</span>
+                    <span class="dash-stat-label">ASSETS</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dashboard Tabs -->
+        <div class="dash-tabs" id="dash-tabs">
+            <button class="dash-tab active" data-tab="assets" id="tab-assets">
+                <span class="material-icons-outlined">vpn_key</span>
+                My Assets
+            </button>
+            <button class="dash-tab" data-tab="credentials" id="tab-credentials">
+                <span class="material-icons-outlined">settings</span>
+                Account
+            </button>
+            <button class="dash-tab" data-tab="history" id="tab-history">
+                <span class="material-icons-outlined">history</span>
+                History
+            </button>
+        </div>
+
+        <!-- Assets Tab -->
+        <div class="dash-tab-content active" id="tab-content-assets">
+            <div class="assets-grid" id="assets-grid">
+                <div class="asset-card">
+                    <div class="asset-icon">🧠</div>
+                    <div class="asset-info">
+                        <h3>Neural-Link Pro</h3>
+                        <span class="asset-type">Global License</span>
+                        <span class="asset-status active">Active</span>
+                    </div>
+                    <div class="asset-actions">
+                        <button class="btn btn-secondary btn-sm">Download SDK</button>
+                    </div>
+                </div>
+                <div class="asset-card">
+                    <div class="asset-icon">👻</div>
+                    <div class="asset-info">
+                        <h3>Ghost Protocol VPN</h3>
+                        <span class="asset-type">Enterprise Node</span>
+                        <span class="asset-status active">Active</span>
+                    </div>
+                    <div class="asset-actions">
+                        <button class="btn btn-secondary btn-sm">Details</button>
+                    </div>
+                </div>
+                <div class="asset-card">
+                    <div class="asset-icon">⚔️</div>
+                    <div class="asset-info">
+                        <h3>Data-Scythe v4</h3>
+                        <span class="asset-type">Single Seat</span>
+                        <span class="asset-status warning">Expiring</span>
+                    </div>
+                    <div class="asset-actions">
+                        <button class="btn btn-secondary btn-sm">Renew</button>
+                    </div>
+                </div>
+                <div class="asset-card">
+                    <div class="asset-icon">🎮</div>
+                    <div class="asset-info">
+                        <h3>Cyberpunk 2077</h3>
+                        <span class="asset-type">Game License</span>
+                        <span class="asset-status active">Active</span>
+                    </div>
+                    <div class="asset-actions">
+                        <button class="btn btn-secondary btn-sm">Launch</button>
+                    </div>
+                </div>
+                <div class="asset-card">
+                    <div class="asset-icon">🎨</div>
+                    <div class="asset-info">
+                        <h3>Adobe Creative Cloud</h3>
+                        <span class="asset-type">Annual License</span>
+                        <span class="asset-status active">Active</span>
+                    </div>
+                    <div class="asset-actions">
+                        <button class="btn btn-secondary btn-sm">Manage</button>
+                    </div>
+                </div>
+                <div class="asset-card">
+                    <div class="asset-icon">🔐</div>
+                    <div class="asset-info">
+                        <h3>NordVPN 1 Year</h3>
+                        <span class="asset-type">Premium Plan</span>
+                        <span class="asset-status active">Active</span>
+                    </div>
+                    <div class="asset-actions">
+                        <button class="btn btn-secondary btn-sm">Connect</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Credentials Tab -->
+        <div class="dash-tab-content" id="tab-content-credentials">
+            <div class="credentials-form">
+                <div class="form-group">
+                    <label for="dash-username">Username</label>
+                    <input type="text" id="dash-username" value="CYBER_PUNK_88" class="form-input" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="dash-email">Email</label>
+                    <input type="email" id="dash-email" value="operative@grid.io" class="form-input">
+                </div>
+                <div class="form-group">
+                    <label for="dash-2fa">Two-Factor Auth</label>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="dash-2fa" checked>
+                        <label for="dash-2fa" class="toggle-label"></label>
+                        <span class="toggle-text">Enabled</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary" id="save-settings-btn">Save Changes</button>
+            </div>
+        </div>
+
+        <!-- History Tab -->
+        <div class="dash-tab-content" id="tab-content-history">
+            <div class="history-list" id="history-list">
+                <div class="history-item">
+                    <div class="history-icon">
+                        <span class="material-icons-outlined">download</span>
+                    </div>
+                    <div class="history-info">
+                        <strong>Discord Nitro — 1 Month</strong>
+                        <span>Purchased • Apr 12, 2026</span>
+                    </div>
+                    <span class="history-amount">-$9.99</span>
+                </div>
+                <div class="history-item">
+                    <div class="history-icon">
+                        <span class="material-icons-outlined">download</span>
+                    </div>
+                    <div class="history-info">
+                        <strong>NordVPN 1 Year</strong>
+                        <span>Purchased • Apr 10, 2026</span>
+                    </div>
+                    <span class="history-amount">-$49.99</span>
+                </div>
+                <div class="history-item">
+                    <div class="history-icon">
+                        <span class="material-icons-outlined">download</span>
+                    </div>
+                    <div class="history-info">
+                        <strong>Adobe Creative Cloud</strong>
+                        <span>Purchased • Apr 8, 2026</span>
+                    </div>
+                    <span class="history-amount">-$54.99</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer-dashboard">
+        <div class="footer-bottom">
+            <span>&copy; 2026 Mezo Store. Copyrights by Moaz elsayed.</span>
+        </div>
+    </footer>
+
+    <!-- Bottom Nav (mobile) -->
+    <nav class="bottom-nav" id="bottom-nav">
+        <a href="index.html" class="bottom-nav-item" id="bnav-market">
+            <span class="material-icons-outlined">grid_view</span>
+            <span>Market</span>
+        </a>
+        <a href="#" class="bottom-nav-item" id="bnav-search">
+            <span class="material-icons-outlined">search</span>
+            <span>Search</span>
+        </a>
+        <a href="dashboard.html" class="bottom-nav-item active" id="bnav-keys">
+            <span class="material-icons-outlined">vpn_key</span>
+            <span>Keys</span>
+        </a>
+        <a href="dashboard.html" class="bottom-nav-item" id="bnav-profile">
+            <span class="material-icons-outlined">person</span>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close-btn" id="cart-close">
+                <span class="material-icons-outlined">close</span>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="cart-empty" id="cart-empty">
+                <span class="material-icons-outlined">shopping_bag</span>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-value" id="cart-total-value">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-block" id="checkout-btn">
+                Proceed to Checkout
+                <span class="material-icons-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Dashboard tab switching
+            const tabs = document.querySelectorAll('.dash-tab');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+                    document.querySelectorAll('.dash-tab-content').forEach(c => c.classList.remove('active'));
+                    const target = tab.dataset.tab;
+                    document.getElementById('tab-content-' + target).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

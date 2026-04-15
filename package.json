@@ -1,0 +1,23 @@
+{
+  "name": "mezo-store",
+  "version": "1.0.0",
+  "description": "Mezo Store Digital Product Store — Admin Dashboard + E-Commerce",
+  "main": "server.js",
+  "engines": {
+    "node": "18.x"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.2",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "sql.js": "^1.11.0",
+    "uuid": "^10.0.0"
+  }
+}

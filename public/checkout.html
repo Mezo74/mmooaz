@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout — Mezo Store</title>
+    <meta name="description" content="Complete your digital asset acquisition securely on Mezo Store.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="has-watermark">
+    <!-- Background Watermark -->
+    <div class="bg-watermark">Moaz elsayed</div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="brand-icon">⬡</span>
+            <span class="brand-text">Mezo<span class="brand-accent"> Store</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link" id="nav-market">Market</a>
+            <a href="#" class="nav-link" id="nav-exchange">Exchange</a>
+            <a href="dashboard.html" class="nav-link" id="nav-vault">Vault</a>
+        </div>
+        <div class="nav-actions">
+            <button class="nav-icon-btn" id="nav-profile-btn">
+                <span class="material-icons-outlined">person</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Checkout Page -->
+    <main class="checkout-page" id="checkout-page">
+        <div class="checkout-header">
+            <div class="section-label">
+                <span class="label-dot"></span>
+                SECURE_TRANSACTION
+            </div>
+            <h1 class="checkout-title">Complete <span class="title-gradient">Acquisition</span></h1>
+            <p class="checkout-subtitle">Your digital assets will be dispatched to the encrypted address provided below immediately upon network confirmation.</p>
+        </div>
+
+        <div class="checkout-grid">
+            <!-- Order Summary -->
+            <div class="checkout-summary">
+                <h2>Order Summary</h2>
+                <div class="checkout-items" id="checkout-items">
+                    <!-- Injected by JS -->
+                </div>
+                <div class="checkout-divider"></div>
+                <div class="checkout-totals">
+                    <div class="total-row">
+                        <span>Subtotal</span>
+                        <span id="checkout-subtotal">$0.00</span>
+                    </div>
+                    <div class="total-row">
+                        <span>Processing Fee</span>
+                        <span id="checkout-fee">$0.00</span>
+                    </div>
+                    <div class="total-row">
+                        <span>Discount</span>
+                        <span class="discount-value" id="checkout-discount">-$0.00</span>
+                    </div>
+                    <div class="checkout-divider"></div>
+                    <div class="total-row total-final">
+                        <span>Total</span>
+                        <span id="checkout-total-final">$0.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment Form -->
+            <div class="checkout-form-section">
+                <h2>Payment Method</h2>
+                <div class="payment-methods">
+                    <label class="payment-option active" id="pay-card">
+                        <input type="radio" name="payment" value="card" checked>
+                        <span class="material-icons-outlined">credit_card</span>
+                        <span>Credit Card</span>
+                    </label>
+                    <label class="payment-option" id="pay-crypto">
+                        <input type="radio" name="payment" value="crypto">
+                        <span class="material-icons-outlined">currency_bitcoin</span>
+                        <span>Crypto</span>
+                    </label>
+                    <label class="payment-option" id="pay-wallet">
+                        <input type="radio" name="payment" value="wallet">
+                        <span class="material-icons-outlined">account_balance_wallet</span>
+                        <span>Wallet</span>
+                    </label>
+                </div>
+
+                <form class="checkout-form" id="checkout-form">
+                    <div class="form-group">
+                        <label for="card-name">Cardholder Name</label>
+                        <input type="text" id="card-name" placeholder="CYBER_PUNK_88" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="card-number">Card Number</label>
+                        <input type="text" id="card-number" placeholder="4242 4242 4242 4242" class="form-input" maxlength="19">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="card-expiry">Expiry</label>
+                            <input type="text" id="card-expiry" placeholder="MM/YY" class="form-input" maxlength="5">
+                        </div>
+                        <div class="form-group">
+                            <label for="card-cvv">CVV</label>
+                            <input type="text" id="card-cvv" placeholder="•••" class="form-input" maxlength="4">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Delivery Email</label>
+                        <input type="email" id="email" placeholder="operative@grid.io" class="form-input">
+                    </div>
+
+                    <div class="promo-code">
+                        <input type="text" id="promo-input" placeholder="Promo Code" class="form-input">
+                        <button type="button" class="btn btn-secondary btn-sm" id="apply-promo-btn">Apply</button>
+                    </div>
+
+                    <button type="submit" class="btn btn-purchase btn-block btn-lg" id="confirm-purchase-btn">
+                        <span class="material-icons-outlined">lock</span>
+                        Confirm Purchase
+                    </button>
+                    
+                    <div class="checkout-trust">
+                        <span class="material-icons-outlined">shield</span>
+                        <span>256-bit SSL Encrypted • Instant Digital Delivery</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer-checkout">
+        <div class="footer-bottom">
+            <span>&copy; 2026 Mezo Store. Copyrights by Moaz elsayed.</span>
+            <div class="footer-legal">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Nav (mobile) -->
+    <nav class="bottom-nav" id="bottom-nav">
+        <a href="index.html" class="bottom-nav-item" id="bnav-market">
+            <span class="material-icons-outlined">grid_view</span>
+            <span>Market</span>
+        </a>
+        <a href="#" class="bottom-nav-item" id="bnav-search">
+            <span class="material-icons-outlined">search</span>
+            <span>Search</span>
+        </a>
+        <a href="dashboard.html" class="bottom-nav-item" id="bnav-keys">
+            <span class="material-icons-outlined">vpn_key</span>
+            <span>Keys</span>
+        </a>
+        <a href="dashboard.html" class="bottom-nav-item" id="bnav-profile">
+            <span class="material-icons-outlined">person</span>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <script src="app.js"></script>
+</body>
+</html>

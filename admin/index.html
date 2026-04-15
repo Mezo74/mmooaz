@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin — Mezo Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="login-page has-watermark">
+    <!-- Background Watermark -->
+    <div class="bg-watermark">Moaz elsayed</div>
+
+
+    <!-- Login Screen -->
+    <div class="login-wrapper" id="login-wrapper">
+        <div class="login-glow"></div>
+        <div class="login-card">
+            <div class="login-brand">
+                <span class="brand-icon">⬡</span>
+                <span class="brand-text">Mezo<span class="brand-accent"> Store</span></span>
+            </div>
+            <h1 class="login-title">Admin Panel</h1>
+            <p class="login-subtitle">Sign in to manage your digital store</p>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-username">Username</label>
+                    <input type="text" id="login-username" class="form-input" placeholder="admin" autocomplete="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" class="form-input" placeholder="••••••••" autocomplete="current-password" required>
+                </div>
+                <div class="login-error" id="login-error"></div>
+                <button type="submit" class="btn btn-primary btn-block" id="login-btn">
+                    <span class="material-icons-outlined">login</span>
+                    Sign In
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dashboard (hidden until login) -->
+    <div class="dashboard-wrapper" id="dashboard-wrapper" style="display:none;">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <span class="brand-icon">⬡</span>
+                <span class="brand-text">Mezo<span class="brand-accent"> Store</span></span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-link active" data-page="overview" id="nav-overview">
+                    <span class="material-icons-outlined">dashboard</span>
+                    <span>Overview</span>
+                </a>
+                <a href="#" class="sidebar-link" data-page="products" id="nav-products">
+                    <span class="material-icons-outlined">inventory_2</span>
+                    <span>Products</span>
+                </a>
+                <a href="#" class="sidebar-link" data-page="categories" id="nav-categories">
+                    <span class="material-icons-outlined">category</span>
+                    <span>Categories</span>
+                </a>
+                <a href="#" class="sidebar-link" data-page="orders" id="nav-orders">
+                    <span class="material-icons-outlined">receipt_long</span>
+                    <span>Orders</span>
+                </a>
+                <a href="#" class="sidebar-link" data-page="settings" id="nav-settings">
+                    <span class="material-icons-outlined">settings</span>
+                    <span>Settings</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="/" class="sidebar-link" target="_blank" id="view-store-link">
+                    <span class="material-icons-outlined">storefront</span>
+                    <span>View Store</span>
+                </a>
+                <a href="#" class="sidebar-link" id="logout-btn">
+                    <span class="material-icons-outlined">logout</span>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="main-content">
+            <!-- Top Bar -->
+            <header class="topbar">
+                <button class="menu-toggle" id="menu-toggle">
+                    <span class="material-icons-outlined">menu</span>
+                </button>
+                <h2 class="page-title" id="page-title">Overview</h2>
+                <div class="topbar-actions">
+                    <span class="admin-name" id="admin-name">Admin</span>
+                    <div class="admin-avatar" id="admin-avatar">A</div>
+                </div>
+            </header>
+
+            <!-- Page: Overview -->
+            <div class="page active" id="page-overview">
+                <div class="stats-grid" id="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon"><span class="material-icons-outlined">attach_money</span></div>
+                        <div class="stat-info">
+                            <span class="stat-value" id="stat-revenue">$0.00</span>
+                            <span class="stat-label">Total Revenue</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon secondary"><span class="material-icons-outlined">receipt_long</span></div>
+                        <div class="stat-info">
+                            <span class="stat-value" id="stat-orders">0</span>
+                            <span class="stat-label">Total Orders</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon tertiary"><span class="material-icons-outlined">inventory_2</span></div>
+                        <div class="stat-info">
+                            <span class="stat-value" id="stat-products">0</span>
+                            <span class="stat-label">Active Products</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon warning"><span class="material-icons-outlined">local_shipping</span></div>
+                        <div class="stat-info">
+                            <span class="stat-value" id="stat-pending">0</span>
+                            <span class="stat-label">Pending Delivery</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dashboard-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Recent Orders</h3>
+                        </div>
+                        <div class="card-body" id="recent-orders">
+                            <div class="empty-state"><span class="material-icons-outlined">inbox</span><p>No orders yet</p></div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Best Sellers</h3>
+                        </div>
+                        <div class="card-body" id="bestsellers-list">
+                            <div class="empty-state"><span class="material-icons-outlined">trending_up</span><p>No sales data</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page: Products -->
+            <div class="page" id="page-products">
+                <div class="page-actions">
+                    <button class="btn btn-primary" id="add-product-btn">
+                        <span class="material-icons-outlined">add</span> Add Product
+                    </button>
+                </div>
+                <div class="card">
+                    <div class="table-wrapper">
+                        <table class="data-table" id="products-table">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Delivery</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="products-tbody">
+                                <tr><td colspan="6" class="empty-cell">No products yet. Add your first product!</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page: Categories -->
+            <div class="page" id="page-categories">
+                <div class="page-actions">
+                    <button class="btn btn-primary" id="add-category-btn">
+                        <span class="material-icons-outlined">add</span> Add Category
+                    </button>
+                </div>
+                <div class="card">
+                    <div class="table-wrapper">
+                        <table class="data-table" id="categories-table">
+                            <thead>
+                                <tr>
+                                    <th>Icon</th>
+                                    <th>Name</th>
+                                    <th>Products</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="categories-tbody">
+                                <tr><td colspan="5" class="empty-cell">No categories yet. Add your first category!</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page: Orders -->
+            <div class="page" id="page-orders">
+                <div class="page-actions">
+                    <div class="filter-row">
+                        <select class="form-select" id="order-status-filter">
+                            <option value="">All Statuses</option>
+                            <option value="pending">Pending</option>
+                            <option value="completed">Completed</option>
+                            <option value="cancelled">Cancelled</option>
+                        </select>
+                        <select class="form-select" id="order-delivery-filter">
+                            <option value="">All Delivery</option>
+                            <option value="pending">Not Delivered</option>
+                            <option value="delivered">Delivered</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="table-wrapper">
+                        <table class="data-table" id="orders-table">
+                            <thead>
+                                <tr>
+                                    <th>Order #</th>
+                                    <th>Customer</th>
+                                    <th>Total</th>
+                                    <th>Status</th>
+                                    <th>Delivery</th>
+                                    <th>Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="orders-tbody">
+                                <tr><td colspan="7" class="empty-cell">No orders yet</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page: Settings -->
+            <div class="page" id="page-settings">
+                <div class="settings-grid">
+                    <div class="card">
+                        <div class="card-header"><h3>Change Password</h3></div>
+                        <div class="card-body">
+                            <form id="password-form">
+                                <div class="form-group">
+                                    <label>Current Password</label>
+                                    <input type="password" id="current-password" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>New Password</label>
+                                    <input type="password" id="new-password" class="form-input" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Update Password</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="card" id="admin-management-card">
+                        <div class="card-header">
+                            <h3>Admin Users</h3>
+                            <button class="btn btn-sm btn-secondary" id="add-admin-btn">
+                                <span class="material-icons-outlined">person_add</span> Add
+                            </button>
+                        </div>
+                        <div class="card-body" id="admins-list"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal" id="modal">
+            <div class="modal-header">
+                <h3 id="modal-title">Modal</h3>
+                <button class="modal-close" id="modal-close">
+                    <span class="material-icons-outlined">close</span>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
